@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jadwal Les Jaya Giri - Area Eksak</title>
+<meta name="theme-color" content="#143f6b">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="robots" content="noindex, nofollow">
+<style>
+html,body{margin:0;height:100%;background:#f3f5f8;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#muat{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#143f6b;font-weight:600}
+#muat img{width:84px;height:84px}
+#muat small{font-weight:400;color:#5b6573;max-width:260px;text-align:center;display:none}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .25s}
+iframe.siap{opacity:1}
+</style>
+</head>
+<body>
+<div id="muat"><img src="/apple-touch-icon.png" alt="Area Eksak">Memuat…<small id="lama">Masih memuat. Periksa sinyal internet Anda, atau tutup lalu buka lagi halaman ini.</small></div>
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbyHct8bsijEC-xQANU2sRaxmuwltMszgi3gioTjJqdu2GaDBU1Z05riAd3mHwZ2-2Lz5g/exec?form=jayagiri" title="Jadwal Les Jaya Giri - Area Eksak" allow="clipboard-write"></iframe>
+<noscript>Aktifkan JavaScript untuk membuka halaman ini.</noscript>
+<script>
+var f = document.getElementById('app');
+f.addEventListener('load', function () { f.className = 'siap'; });
+setTimeout(function () { document.getElementById('lama').style.display = 'block'; }, 15000);
+</script>
+</body>
+</html>
