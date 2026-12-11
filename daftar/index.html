@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pendaftaran Siswa Baru - Area Eksak</title>
+<meta name="theme-color" content="#0f2a44">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="description" content="Form pendaftaran siswa baru Bimbel Area Eksak">
+<style>
+html,body{margin:0;height:100%;background:#f3f5f8;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#muat{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#0f2a44;font-weight:600}
+#muat .lingkar{width:84px;height:84px;border-radius:50%;overflow:hidden}
+#muat img{width:100px;height:100px;margin:-8px;display:block}
+#muat small{font-weight:400;color:#5b6573;max-width:260px;text-align:center;display:none}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#f3f5f8;opacity:0;transition:opacity .2s}
+iframe.siap{opacity:1}
+</style>
+</head>
+<body>
+<div id="muat"><div class="lingkar"><img src="/apple-touch-icon.png" alt="Area Eksak"></div>Memuat…<small id="lama">Masih memuat. Periksa sinyal internet Anda, atau tutup lalu buka lagi halaman ini.</small></div>
+<iframe id="app" title="Pendaftaran Siswa Baru - Area Eksak" allow="clipboard-write"></iframe>
+<noscript>Aktifkan JavaScript untuk membuka halaman ini.</noscript>
+<script>
+var f = document.getElementById('app'), c = (location.search.match(/[?&]c=([A-Za-z%20+ ]{1,40})/) || [])[1] || '';
+f.addEventListener('load', function () { if (f.src.indexOf('script.google') < 0) return; f.className = 'siap'; setTimeout(function () { document.getElementById('muat').style.display = 'none'; }, 250); });
+f.src = 'https://script.google.com/macros/s/AKfycbxcOwV1aHm2J9Y6rvslOhPr4hKZ-nYT_d1BZRDkAMEFULAXzN3BMWtwMVEEA3Fmw0wQ/exec?p=daftar' + (c ? '&cabang=' + encodeURIComponent(decodeURIComponent(c.replace(/\+/g, ' '))) : '');
+setTimeout(function () { document.getElementById('lama').style.display = 'block'; }, 15000);
+</script>
+</body>
+</html>
